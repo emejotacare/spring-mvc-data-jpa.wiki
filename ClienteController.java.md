@@ -13,3 +13,5 @@ A continuación de la anotación elegida, añadiríamos el método para listar:
 	        model.addAttribute("clientes", clienteRepository.findAll());
 	        return "listarClientes";
     }
+
+* **Model model** --> Se utiliza para pasarle datos a la vista
