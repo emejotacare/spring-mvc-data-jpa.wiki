@@ -4,7 +4,7 @@
 
      @RequestMapping(value = "/listar", method = RequestMethod.GET)
 
-Por defecto, si se omite el atributo method, el tipo de petición será GET, de forma que la anotación anterior quedaría de la siguiente manera:
+El atributo method = RequestMethod.GET es opcional cuando la petición es GET, de forma que la anotación anterior quedaría de la siguiente manera:
 
      @RequestMapping(value = "/listar")
     
