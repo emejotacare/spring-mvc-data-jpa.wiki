@@ -1,10 +1,23 @@
-# Versión 1 de las anotaciones del método listarClientes con @RequestMapping:
+# Versiones para peticiones GET (Para listar)
+
+### Versión 1 de las anotaciones con @RequestMapping:
 
      @RequestMapping(value = "/listar", method = RequestMethod.GET)
-    
 
-# Versión 2 @GetMapping:
+Por defecto, si se omite el atributo method, el tipo de petición será GET, de forma que la anotación anterior quedaría de la siguiente manera:
+
+     @RequestMapping(value = "/listar")
+    
+Pudiéndola simplificar aún más así:
+
+     @RequestMapping("/listar")
+
+### Versión 2 con @GetMapping:
       @GetMapping(value = "/listar")
+
+Podemos omitir el atributo _value_:
+
+      @GetMapping("/listar")
 
 A continuación de la anotación elegida, añadiríamos el método para listar:
 
