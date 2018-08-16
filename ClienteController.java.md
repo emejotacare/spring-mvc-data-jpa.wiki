@@ -27,4 +27,24 @@ A continuación de la anotación elegida, añadiríamos el método para listar:
 	        return "listarClientes";
     }
 
-* **Model model** --> Se utiliza para pasarle datos a la vista
+# Versiones para pasar el modelo a los métodos get:
+
+### Ejemplo 1 utilizando la clase Model:
+
+	@GetMapping("/form")
+	public String mostrarFormInsert(Model model) {
+		Cliente c = new Cliente();
+		model.addAttribute("cliente", c);
+		model.addAttribute("titulo", "Listado de Clientes");
+		return "form"; //nombre de la vista
+	}
+
+### Ejemplo 2 utilizando la interfaz Map:
+
+	@RequestMapping(value = "/form")
+	public String mostrarFormInsert(Map<String, Object> model) {
+		Cliente c = new Cliente();
+		model.put("cliente", c);
+		model.put("titulo", "Listado de Clientes");
+		return "form";
+	}
